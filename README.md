@@ -6,8 +6,8 @@ Official release builds for BacX Android Executor.
 
 | File | Size | SHA-256 | Target |
 | --- | ---: | --- | --- |
-| `BacX_Android.apk` | 208,014,490 bytes | `2e97767dfc3b356c6bb155520f66f06a80b32836885b7bed9e0a946e24da6f7f` | Roblox 2.750.2046 (`com.roblox.client`), arm64-v8a + x86_64 |
-| `BacX_VNG.apk` | 146,540,048 bytes | `d5a8ea6a615a5069272e26c9cc77a072d553bd94ed0e3c73d278efd9b3340d8a` | Roblox VNG 2.750.2046 (`com.roblox.client.vnggames`), arm64-v8a |
+| `BacX_Android.apk` | 208,014,490 bytes | `43270c504b5f9e3c048617e71a604f9f2a5e25488b4ad9e67f178745612d8b1b` | Roblox 2.750.2046 (`com.roblox.client`), arm64-v8a + x86_64 |
+| `BacX_VNG.apk` | 146,540,048 bytes | `c8bf3394b59904e248ba6cd624839e93287f712a349dfaa6e9a9be319a6ecbeb` | Roblox VNG 2.750.2046 (`com.roblox.client.vnggames`), arm64-v8a |
 
 Download the APKs from the Releases page or from the official site: https://bacx.site
 
